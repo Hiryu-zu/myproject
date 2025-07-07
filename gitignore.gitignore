@@ -1,0 +1,23 @@
+# 仮想環境
+venv/
+env/
+
+# Pythonキャッシュ
+__pycache__/
+*.pyc
+
+# SQLite DB
+*.sqlite3
+db.sqlite3
+
+# ログや環境変数
+*.log
+.env
+
+# Djangoマイグレーションキャッシュ
+**/migrations/*.pyc
+**/migrations/__pycache__/
+
+# IDEやエディタの設定
+.vscode/
+.idea/
